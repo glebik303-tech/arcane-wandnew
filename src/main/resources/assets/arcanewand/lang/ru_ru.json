@@ -1,0 +1,11 @@
+{
+  "item.arcanewand.arcane_wand": "Волшебная палочка",
+  "ability.arcanewand.0": "Звёздопад",
+  "ability.arcanewand.1": "Лунный рывок",
+  "ability.arcanewand.2": "Ледяная нова",
+  "message.arcanewand.selected": "Заклинание: %s",
+  "message.arcanewand.no_target": "Цель слишком далеко!",
+  "message.arcanewand.no_space": "Там нет места для телепорта!",
+  "tooltip.arcanewand.current": "Выбрано: %s",
+  "tooltip.arcanewand.how": "ПКМ — заклинание, Shift+ПКМ — сменить"
+}

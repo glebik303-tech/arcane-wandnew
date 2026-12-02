@@ -1,0 +1,11 @@
+{
+  "item.arcanewand.arcane_wand": "Arcane Wand",
+  "ability.arcanewand.0": "Starfall",
+  "ability.arcanewand.1": "Lunar Blink",
+  "ability.arcanewand.2": "Frost Nova",
+  "message.arcanewand.selected": "Spell: %s",
+  "message.arcanewand.no_target": "Target is too far!",
+  "message.arcanewand.no_space": "No room to teleport there!",
+  "tooltip.arcanewand.current": "Selected: %s",
+  "tooltip.arcanewand.how": "Right-click: cast, Shift+Right-click: switch"
+}
